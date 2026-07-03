@@ -12,13 +12,11 @@ export default function AddonsPage() {
       <div className="page-card">
         <Navbar />
         <div className="page-header">
-          <div>
+          <div className="page-header-text">
             <h1>Addons Selection</h1>
-            <p>Select the equipment and services you need for the event.</p>
+            
           </div>
-          <Link to="/meals" className="step-link">
-            Continue to Meals
-          </Link>
+       
         </div>
 
         <AddonList />

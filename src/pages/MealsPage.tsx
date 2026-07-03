@@ -12,13 +12,11 @@ function MealsPage() {
       <div className="page-card">
         <Navbar />
         <div className="page-header">
-          <div>
+          <div className="page-header-text">
             <h1>Meal Selection</h1>
-            <p>Enter the number of attendees and choose the meal packages to serve.</p>
+           
           </div>
-          <Link to="/details" className="step-link">
-            Review Order
-          </Link>
+      
         </div>
 
         <div className="section-card">

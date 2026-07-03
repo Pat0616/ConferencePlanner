@@ -12,13 +12,10 @@ export default function VenuePage() {
       <div className="page-card">
         <Navbar />
         <div className="page-header">
-          <div>
+          <div className="page-header-text">
             <h1>Venue Selection</h1>
-            <p>Choose the conference rooms you want to reserve and set the quantity for each.</p>
           </div>
-          <Link to="/addons" className="step-link">
-            Continue to Addons
-          </Link>
+          
         </div>
 
         <RoomList />
