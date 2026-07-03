@@ -1,11 +1,11 @@
-import { Link } from "react-router-dom";
+
 import Navbar from "../components/Navbar";
 import MealList from "../components/Meals/MealList";
 import { useOrder } from "../context/OrderContext";
 import "../styles/planner.css";
 
 function MealsPage() {
-  const { mealTotal, mealAttendees, setMealAttendees, orderLines } = useOrder();
+  const { mealTotal, mealAttendees, setMealAttendees } = useOrder();
 
   return (
     <div className="page-shell">
@@ -34,20 +34,7 @@ function MealsPage() {
 
         <MealList />
 
-        <div className="summary-card">
-          <h3>Meal Summary</h3>
-          <ul className="summary-list">
-            {orderLines
-              .filter((item) => item.category === "meal")
-              .map((item) => (
-                <li key={item.id}>
-                  <span>{item.name}</span>
-                  <span>₱{item.total.toLocaleString()}</span>
-                </li>
-              ))}
-          </ul>
-          
-        </div>
+     
 
         <div className="summary-card2">
               <div className="summary-total">Meal Total: ₱{mealTotal.toLocaleString()}</div>

@@ -42,7 +42,7 @@ function ShowDetailsPage() {
         </div>
 
         <div className="summary-card">
-          <h3>Grand Total</h3>
+          <h3>Overall Total</h3>
           <div className="summary-total">₱{grandTotal.toLocaleString()}</div>
           <button className="confirm-btn" style={{ marginTop: 16 }} disabled = {grandTotal === 0}>
             Confirm Order
