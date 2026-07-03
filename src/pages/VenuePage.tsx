@@ -32,8 +32,13 @@ export default function VenuePage() {
                 </li>
               ))}
           </ul>
-          <div className="summary-total">Venue Total: ₱{venueTotal.toLocaleString()}</div>
+          
         </div>
+
+              <div className="summary-card2">
+                <div className="summary-total">Venue Total: ₱{venueTotal.toLocaleString()}</div>
+              </div>
+
       </div>
     </div>
   );

@@ -35,6 +35,11 @@ export default function AddonsPage() {
           </ul>
           <div className="summary-total">Addon Total: ₱{addonTotal.toLocaleString()}</div>
         </div>
+
+      <div className="summary-card2">
+              <div className="summary-total">Addon Total: ₱{addonTotal.toLocaleString()}</div>
+            </div>
+
       </div>
     </div>
   );

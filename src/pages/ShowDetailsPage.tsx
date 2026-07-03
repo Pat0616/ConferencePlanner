@@ -10,9 +10,9 @@ function ShowDetailsPage() {
       <div className="page-card">
         <Navbar />
         <div className="page-header">
-          <div>
+          <div className="page-header-text">
             <h1>Order Details</h1>
-            <p>Review every item you selected before confirming your order.</p>
+           
           </div>
         </div>
 

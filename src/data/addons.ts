@@ -9,26 +9,32 @@ export const addons: Addon[] = [
   {
     id: 1,
     name: "Projector",
-    price: 500,
+    price: 200,
     image: "/public/projector.jpg",
   },
   {
     id: 2,
-    name: "Sound System",
-    price: 800,
+    name: "Speaker",
+    price: 35,
     image: "/public/speaker.jpg",
   },
   {
     id: 3,
-    name: "Lighting Setup",
-    price: 700,
-    image: "/public/lighting.jpg",
-  },
-  {
-    id: 4,
     name: "Microphone",
-    price: 300,
+    price: 45,
     image: "/public/mic.jpg",
+  },
+   {
+    id: 4,
+    name: "Whiteboards",
+    price: 80,
+    image: "/public/whiteboard.jpg",
+  },
+   {
+    id: 5,
+    name: "Signage",
+    price: 80,
+    image: "/public/signage.jpg",
   },
 
 ];

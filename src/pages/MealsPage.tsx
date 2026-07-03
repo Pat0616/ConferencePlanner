@@ -46,8 +46,13 @@ function MealsPage() {
                 </li>
               ))}
           </ul>
-          <div className="summary-total">Meal Total: ₱{mealTotal.toLocaleString()}</div>
+          
         </div>
+
+        <div className="summary-card2">
+              <div className="summary-total">Meal Total: ₱{mealTotal.toLocaleString()}</div>
+        </div>
+
       </div>
     </div>
   );
